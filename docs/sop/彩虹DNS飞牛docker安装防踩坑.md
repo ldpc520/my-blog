@@ -67,7 +67,7 @@ sql_mode=STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_
 ```
 docker exec -it dnsmgr-mysql /bin/bash
 mysql -uroot -p123456
-create database dnsmgr
+create database dnsmgr;
 ```
 在install界面链接IP填写dnsmgr-mysql
 ![安装界面](https://img.sdjy.eu.org/image/chdns.png)
