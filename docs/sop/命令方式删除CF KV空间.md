@@ -1,4 +1,4 @@
-# 步骤一
+# 命令方式删除CF KV空间
 1. 装 Node.js（LTS 版）
 
 去官网 https://nodejs.org
