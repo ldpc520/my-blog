@@ -59,11 +59,11 @@ export default defineConfig({
           }, 
           {
             text: '网站导航',
-            link: 'https://nav.sdjy.eu.org'
+            link: 'https://nav.sdyun.eu.org'
           },
           {
-            text: 'Alist网盘',
-            link: 'https://alist.527200.xyz'
+            text: 'OpenList',
+            link: 'https://pan.527200.xyz'
           }
         ]
       },
@@ -80,7 +80,7 @@ export default defineConfig({
           },
           {
             text: '文件管理',
-            link: 'https://zfile.527200.xyz:9527'
+            link: 'https://zdir.527200.xyz'
           },
           {
             text: '在线tools',
@@ -89,10 +89,6 @@ export default defineConfig({
           {
             text: '图片+水印',
             link: 'https://image.sdyun.eu.org'
-          },
-          {
-            text: '证件照PS',
-            link: 'https://ps.527200.xyz:9527'
           },
           {
             text: '在线简历生成',
