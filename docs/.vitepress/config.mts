@@ -47,8 +47,8 @@ export default defineConfig({
     // },
     nav: [
       {
-        text: '关于',
-        link: '/about'
+        text: '导航',
+        link: 'https://sun.527200.xyz'
       },
       {
         text: '个人作品',
